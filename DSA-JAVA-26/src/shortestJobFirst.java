@@ -1,3 +1,4 @@
+import java.util.Arrays;
 
 public class shortestJobFirst {
 	static int solve(int[] bt) {
